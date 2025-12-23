@@ -2,6 +2,8 @@ from PIL import Image
 import torchvision.transforms as transforms
 import torch
 
+import utils.transport
+import utils.session
 # Define device
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
